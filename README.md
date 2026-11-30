@@ -25,6 +25,8 @@ The email address used to agree to Let's Encrypt's TOS and subscribe to cert-rel
 
 By default, this role configures a systemd timer to run under the provided user every day. The defaults run `certbot renew` (or `certbot-auto renew`). The account used should be a non-root account.
 
+Define `certbot_auto_renew_user` to change the certificate ownership after generation
+
 # Standalone Certificate Generation
 
 Services that should be stopped while `certbot` runs it's own standalone server on ports 80 and 443. Other valid values might be `apache2`, or any other serivce that might use these ports.

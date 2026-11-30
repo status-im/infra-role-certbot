@@ -28,7 +28,6 @@ certbot_create_arguments: >-
   --email={{ certbot_admin_email }}
   --cert-name={{ cert_item.domains[0] }}
   --domains={{ cert_item.domains | join(',') }}
-
 certbot_services_to_stop: []
 # - nginx
 # - apache
@@ -51,3 +50,4 @@ certbot_auto_renew_restart: 'on-abnormal'
 certbot_auto_renew_restart_mode: 'direct'
 certbot_auto_renew_restart_delay: 600
 certbot_auto_renew_restart_retries: 1
+#certbot_auto_renew_user: 'user'
